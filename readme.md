@@ -45,6 +45,15 @@ class Vasanth:
             "AWS (EC2, S3, IAM, VPC)",
             "DevOps"
         ]
+        self.skills = [
+            "Linux Administration",
+            "Technical Troubleshooting",
+            "Networking",
+            "Shell Scripting",
+            "Docker",
+            "Virtualization",
+            "WHM & cPanel"
+        ]
 
     def motto(self):
         return "Troubleshoot. Learn. Automate. Improve."
@@ -75,6 +84,7 @@ print(me.motto())
 | 📈 **Monitoring** | System performance tools, log analysis, Prometheus and Grafana |
 | ☁️ **Cloud Basics** | AWS (EC2, S3, IAM, VPC) |
 | 📡 **Others** | Networking, Git, and Windows administration |
+| 🌐 **Web Hosting** | WHM and cPanel server and account management |
 
 </div>
 
@@ -130,6 +140,14 @@ print(me.motto())
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+<h3 align="center">Web Hosting & Control Panels</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/WHM-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" />
+  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" />
