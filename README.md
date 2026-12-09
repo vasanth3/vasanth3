@@ -127,7 +127,7 @@ I'm open to **mentoring-style discussions, collaboration, and opportunities** in
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vasanthb-738469333)
+[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vasanth-b-738469333/)
 [![Email](https://img.shields.io/badge/Send_an-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vasanth36890@gmail.com)
 
 </div>
