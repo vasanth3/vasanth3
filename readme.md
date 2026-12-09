@@ -167,14 +167,6 @@ print(me.motto())
   <img src="https://streak-stats.demolab.com?user=vasanth3&theme=tokyonight&hide_border=true" />
 </p>
 
-<h2 align="center">📈 GitHub Activity Graph</h2>
-
-<p align="center">
-  <img alt="Vasanth's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vasanth3&theme=tokyo-night&hide_border=true" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" />
-
 <h2 align="center">💼 Work Experience</h2>
 
 <table align="center">
