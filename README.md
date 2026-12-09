@@ -92,15 +92,6 @@ I'm an aspiring **System Administrator and DevOps engineer** based in the **Grea
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=vasanth3&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasanth3&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vasanth3&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vasanth3&theme=tokyo-night&hide_border=true" width="95%" />
-
 </div>
 
 ---
